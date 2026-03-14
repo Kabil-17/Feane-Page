@@ -1,0 +1,75 @@
+
+    [
+        {
+            "id":1,
+            "image":"/src/assets/images/f1.png",
+            "title":"Delicious Pizza",
+            "des":"Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque",
+            "price":"$20",
+            "category":"Pizza"
+        },
+        {
+            "id":2,
+            "image":"/src/assets/images/f2.png",
+            "title":"Delicious burger",
+            "des":"Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque",
+            "price":"$15",
+            "category":"Burger"
+        },
+        {
+            "id":3,
+            "image":"/src/assets/images/f3.png",
+            "title":"Delicious Pizza",
+            "des":"Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque",
+            "price":"$17",
+            "category":"Pizza"
+        },
+        {
+            "id":4,
+            "image":"/src/assets/images/f4.png",
+            "title":"Delicious Pasta",
+            "des":"Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque",
+            "price":"$18",
+            "category":"Pasta"
+        },
+        {
+            "id":5,
+            "image":"/src/assets/images/f5.png",
+            "title":"French Fries",
+            "des":"Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque",
+            "price":"$10",
+            "category":"Fries"
+        },
+        {
+            "id":6,
+            "image":"/src/assets/images/f6.png",
+            "title":"Delicious Pizza",
+            "des":"Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque",
+            "price":"$15",
+            "category":"Pizza"
+        },
+        {
+            "id":7,
+            "image":"/src/assets/images/f7.png",
+            "title":"Tasty Burger",
+            "des":"Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque",
+            "price":"$12",
+            "category":"Burger"
+        },
+        {
+            "id":8,
+            "image":"/src/assets/images/f8.png",
+            "title":"Tasty Burger",
+            "des":"Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque",
+            "price":"$14",
+            "category":"Burger"
+        },
+        {
+            "id":9,
+            "image":"/src/assets/images/f9.png",
+            "title":"Delicious Pasta",
+            "des":"Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque",
+            "price":"$10",
+            "category":"Pasta"
+        }
+    ]

@@ -1,0 +1,26 @@
+[
+    {
+        "name":"Mike Michell",
+        "secName":"manga aliqua",
+        "review":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusantium quia possimus incidunt eos earum non ducimus sunt nemo ratione iusto.",
+        "image":"src/assets/images/client1.jpg"
+    },
+    {
+        "name":"Mike Michell",
+        "secName":"manga aliqua",
+        "review":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusantium quia possimus incidunt eos earum non ducimus sunt nemo ratione iusto.",
+        "image":"src/assets/images/client2.jpg"
+    },
+    {
+        "name":"Mike Michell",
+        "secName":"manga aliqua",
+        "review":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusantium quia possimus incidunt eos earum non ducimus sunt nemo ratione iusto.",
+        "image":"src/assets/images/client1.jpg"
+    },
+    {
+        "name":"Mike Michell",
+        "secName":"manga aliqua",
+        "review":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusantium quia possimus incidunt eos earum non ducimus sunt nemo ratione iusto.",
+        "image":"src/assets/images/client2.jpg"
+    }
+]
