@@ -6,7 +6,6 @@ import Home from './Home.tsx'
 import Menu from './Menu.tsx'
 import About from './About.tsx'
 import BookTable from './BookTable.tsx'
-import Navbar from './Navbar.tsx'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 
 const router = createBrowserRouter([
